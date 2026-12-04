@@ -1,0 +1,26 @@
+# 渲染输出（可用脚本重新生成，体积大，不入库）
+frames/
+frames_*/
+*.blend1
+
+# 长版成片（3 分钟循环版，可由 8 秒版拼出）
+*_3分钟_1080p.mp4
+
+# 中间试验产物
+v2_*.png
+v3_*.png
+v4_*.png
+pal_*.png
+vt_*.png
+diag_*.png
+check_*.png
+preview_0*.png
+A_*.png
+B_*.png
+C_*.png
+D_*.png
+E_*.png
+F_*.png
+qa_*.png
+xingkong_8s.mp4
+preview_*.png
